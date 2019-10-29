@@ -12,3 +12,8 @@ P6XgyoccGDbZiFz7Lg6eeZLh9Vsef6DkaTXSZc6unqSEGpB6
 SUQVkpVLWAdusecec6ivtKB316NyoyTxf4jqXpxUDmDxHkVL
 ```
 token: `2GHPKw5TBbZYFHUkpUbKWMDYGpaBntYacj9JcCg5yXGcNTZ7sGBEZvkgCk9kz`
+
+### Max's iOS Simulator Peer
+```
+better visa outside false monster trend fork person indoor rent country idle
+```
