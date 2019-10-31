@@ -16,4 +16,6 @@ token: `2GHPKw5TBbZYFHUkpUbKWMDYGpaBntYacj9JcCg5yXGcNTZ7sGBEZvkgCk9kz`
 ### Max's iOS Simulator Peer
 ```
 better visa outside false monster trend fork person indoor rent country idle
+P6kQL3d5op9zhorXj2xHoYgzjtuKtPkAACwE9HYJ8YfzJ7VJ
+SVB2mggzFvmG8UsGAfLeEYuFwrbKbHcwmLg4aSjDJBwEVwX8
 ```
